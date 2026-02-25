@@ -8,6 +8,12 @@ Naoya Yamamoto (“Kwiksher”) operates the website of kwiksher.com. It is Kwik
 * https://kwiksher.com.
 * <a href="https://kwiksher.com/about-us/"> About Us </a>
 
+**Owner & App Information**
+
+- **Owner:** Naoya Yamamoto (doing business as Kwiksher).
+- **Google Play developer name:** ymmtny.
+- **Demo app:** "Kwik The Cat" — a demo application available on the Google Play Store (package name: `com.kwiksher.kwikthecat`).
+
 Your privacy is very important to us. At Kwiksher we have a few fundamental principles that we follow:
 
 * We don’t ask you for personal information unless we truly need it. (We can’t stand services that ask you for things like your gender or income level for no apparent reason.)
