@@ -55,9 +55,12 @@ Modern creation is moving away from manual coding toward high-level orchestratio
 
 Everything I am building—the CLI, the Editor, the documentation—points toward a single philosophy: **Co-Existence**.
 
-Inspired by the work of Ethan Mollick, I believe the future is a symbiotic relationship where the human remains the director of the machine. It's about:
-* Retaining your judgment and autonomy.
-* Using AI as a tool, not a replacement.
-* Building a durable human advantage through creative direction.
+
+- https://co-existence.ai/
+ 
+  Inspired by the work of [Ethan Mollick](https://x.com/emollick), I believe the future is a symbiotic relationship where the human remains the director of the machine. It's about:
+  * Retaining your judgment and autonomy.
+  * Using AI as a tool, not a replacement.
+  * Building a durable human advantage through creative direction.
 
 **Balance your creativity with AI intelligence. This is Co-Existence.**
